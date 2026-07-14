@@ -60,7 +60,12 @@ address {
   font-style: normal;
 }
 
-
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
 .modal {
   display: none; /* Сховати модальне вікно за замовчуванням */
   position: fixed; /* Залишити модальне вікно на місці */
@@ -110,6 +115,7 @@ address {
     grid-template-rows: repeat(4, 70px);    /* 4 рядки */
     gap: 10px; /* Відстань між блоками */
     justify-content: center;
+    
     margin-top: 5px;
 }
 .block {
