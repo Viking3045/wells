@@ -81,7 +81,7 @@ address {
 
 .modal-content {
   background-color: #2F303A;
-  margin: 15% auto; /* 15% зверху і центр по горизонталі */
+  margin: 5% auto; /* 15% зверху і центр по горизонталі */
   padding: 20px;
   border-radius: 10px;
   width: 80%; /* Ширина */
@@ -112,17 +112,16 @@ address {
 .container {
     display: grid;
     grid-template-columns: repeat(4, 70px); /* 4 колонки */
-    grid-template-rows: repeat(4, 70px);    /* 4 рядки */
-    gap: 10px; /* Відстань між блоками */
+    grid-template-rows: repeat(4, 30px);    /* 4 рядки */
+    gap: 1px; /* Відстань між блоками */
     justify-content: center;
     
     margin-top: 5px;
 }
 .block {
   min-width: 70px;
-  min-height: 70px;
-    background-color: #4CAF50;
-    color: white;
+  min-height: 30px;
+   
     display: flex;
     justify-content: center;
     align-items: center;
@@ -133,6 +132,7 @@ address {
   visibility: hidden;
 }
 .btn{
+  display: flex;
    width: 100%;
     height: 100%;
     border: none;
@@ -141,4 +141,97 @@ address {
     font-size: 20px;
     cursor: pointer;
    border-radius: 8px;
+   justify-content: center;
+    align-items: center;
+}
+.small{
+ background-color: #4CAF50;
+  color: white;
+    font-weight: bold;
+}
+.border-button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  background:#4CAF50;
+  color: aliceblue;
+  border-radius: 50%;
+}
+
+.middle{
+  background-color: orange;
+  color: white;
+    font-weight: bold;
+}
+.border-button-middle{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  background:orange;
+  color: aliceblue;
+  border-radius: 50%;
+}
+.high{
+  background-color: red;
+  color: white;
+    font-weight: bold;
+}
+.border-button-high{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 25px;
+  background:red;
+  color: aliceblue;
+  border-radius: 50%;
+}
+.gas{
+    background:white;
+    color: #3942a8 ;
+  font-weight: bold;
+      display: flex;
+    align-items: center;
+}
+.gas::before{
+  content: "";
+    width: 15px;
+    height: 24px;
+    background: url("img/gas.png") no-repeat center/contain;
+    margin-right: 1px;
+    flex-shrink: 0;
+}
+.oil_and_gas{
+  background:white;
+    color: orange ;
+  font-weight: bold;
+   display: flex;
+    align-items: center;
+}
+.oil_and_gas::before{
+  content: "";
+    width: 15px;
+    height: 15px;
+    background: url("img/oilAndGas.png") no-repeat center/contain;
+    margin-right: 0;
+    flex-shrink: 0;
+}
+.oil{
+    background:white;
+    color: black ;
+  font-weight: bold;
+   display: flex;
+    align-items: center;
+}
+.oil::before{
+  content: "";
+    width: 15px;
+    height: 15px;
+    background: url("img/oil.png") no-repeat center/contain;
+    margin-right: 1px;
+    flex-shrink: 0;
 }
